@@ -1,0 +1,33 @@
+/* style.css FAYLIGA QO'SHILADI */
+
+body {
+    /* 1. Rasm manzilini belgilash */
+    background-image: url('orqafon.jpg'); 
+    
+    /* 2. Rasmni butun fon bo'ylab cho'zish (proporsiyani saqlagan holda) */
+    background-size: cover; 
+    
+    /* 3. Fon rasmini takrorlamaslik */
+    background-repeat: no-repeat; 
+    
+    /* 4. Skroll qilganda rasmni joyida ushlab turish (ixtiyoriy) */
+    background-attachment: fixed;
+    
+    /* 5. Orqa fon rangini belgilash (agar rasm yuklanmasa yoki shaffof bo'lsa ko'rinadi) */
+    background-color: #f0f0f0; 
+}
+/* b-style.css FAYLIGA QO'SHILADI */
+
+.navbar-brand i {
+    /* Matn rangini alohida ta'kidlash (agar Bootstrap sinfi ustidan yozish kerak bo'lsa) */
+    /* color: #FFD700 !important; /* Agar o'zingizning sariq rangizni bermoqchi bo'lsangiz */
+    
+    /* Ikonkadan keyingi matndan ajratish uchun o'ng tomondan bo'shliq */
+    margin-right: 5px; 
+}
+
+.navbar-brand {
+    /* Logotipni vertikal o'rtaga joylash uchun */
+    display: flex;
+    align-items: center;
+}
